@@ -77,8 +77,7 @@ Initial implementation and architecture planning are currently in progress.
 
 👥 Authors
 Nur-A-Marzan Dipro
-Nusrat Nourin Nisa
-Wahidul Islam Talukdar
+
 📖 Research Motivation
 
 Traditional supervised anomaly detection systems require large labeled datasets, which are difficult to obtain due to the rarity of anomalous samples. MAVAD investigates how multimodal vision-language systems can improve anomaly detection accuracy, interpretability, and adaptability while maintaining computational efficiency.
